@@ -4,7 +4,9 @@
 
 A personal AI assistant designed to run offline on the user's own device.
 
-**Status:** Rebuilding from scratch, step by step. This repository holds planning documents only. No source code is published here yet.
+**Status:** Rebuilding from scratch, step by step.
+
+LISA and Arch AI are the same assistant. This repository holds the overall plan. The code is developed in [Arch AI](https://github.com/surajarch02-prog/Arch_AI-Autonomous_Assistant).
 
 ## Purpose
 
